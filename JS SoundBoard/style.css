@@ -1,0 +1,44 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #222;
+  color: #fff;
+  padding: 30px;
+}
+
+.soundboard {
+  display: grid;
+  grid-template-columns: repeat(2, 150px);
+  gap: 15px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.sound-btn {
+  padding: 15px;
+  font-size: 18px;
+  background: #444;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.sound-btn:hover {
+  background: #666;
+}
+
+.controls {
+  margin-top: 30px;
+}
+
+#muteBtn {
+  padding: 10px 15px;
+  margin-left: 10px;
+  background: #ff4d4d;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+}
